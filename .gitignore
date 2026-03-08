@@ -1,0 +1,18 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (PDFs may be large / proprietary)
+data/papers/*.pdf
+data/chroma_db/
+
+# Outputs (keep structure, ignore content)
+data/extracted/*.csv
+
+# IDE
+.idea/
+.vscode/
+*.ipynb_checkpoints/
